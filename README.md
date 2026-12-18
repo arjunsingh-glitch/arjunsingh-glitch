@@ -13,9 +13,8 @@ SDE Intern <b>@InboxKit</b> · Semester-Long Intern <b>@FOSSEE, IIT Bombay</b> �
 
 |  | Building |
 |---|---|
+| 🔎 **[Freshroles](https://arjunsingh-glitch.github.io/freshroles/)** | Every tech job, straight from the company's careers page: salary, visa sponsorship, remote. Free, updated daily. |
 | 🛰️ **[Stackwatch](https://github.com/arjunsingh-glitch/stackwatch)** | Buying signals for sales teams from companies' job posts. Go, Docker, Kubernetes. |
-| 🩺 **[Simulation Doctor](https://github.com/arjunsingh-glitch/esim-simulation-doctor)** | Catches circuit simulations that "succeed" but are wrong. [FOSSEE/eSim#665](https://github.com/FOSSEE/eSim/pull/665) |
-| 📰 **[NewsGuard](https://github.com/arjunsingh-glitch/NewsGuard)** | Fake-news detection with scikit-learn behind a Flask API. |
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=go,js,python,java,nodejs,react,nextjs,mongodb,redis,docker,kubernetes,githubactions,linux&theme=dark" alt="Go, JavaScript, Python, Java, Node.js, React, Next.js, MongoDB, Redis, Docker, Kubernetes, GitHub Actions, Linux">
