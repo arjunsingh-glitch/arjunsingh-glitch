@@ -33,7 +33,7 @@
   <path class="wave trace" d="M20 100 C40 60,55 52,70 52 L110 52 C125 52,140 148,170 148 L210 148 C225 148,240 52,270 52 L310 52 C325 52,340 148,370 148 L410 148 C425 148,440 52,470 52 L510 52 C525 52,540 148,570 148 L610 148 C625 148,640 52,670 52 L710 52 C725 52,740 148,770 148 L810 148 C825 148,850 100,880 100" pathLength="1400"/>
   <rect x="0" y="66" width="900" height="70" fill="#07090a" fill-opacity=".74"/>
   <text class="name" x="40" y="118">Arjun Singh</text>
-  <text class="role" x="372" y="116">software engineer · catches what others miss</text>
+  <text class="role" x="372" y="116">software engineer · backend &amp; data</text>
   <text class="hud" x="40" y="186">$ ngspice arjun.cir  ✓ simulation completed successfully</text>
   <rect class="cursor" x="468" y="176" width="7" height="13"/>
 </svg>
