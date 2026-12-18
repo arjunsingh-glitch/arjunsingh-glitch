@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200" role="img" aria-label="Arjun Singh: software engineer">
+  <style>
+    .bg { fill: #07090a; }
+    .grid { stroke: #5cffb1; stroke-opacity: .07; stroke-width: 1; }
+    .axis { stroke: #5cffb1; stroke-opacity: .16; stroke-width: 1; }
+    .wave { fill: none; stroke: #5cffb1; stroke-width: 2.5; stroke-linejoin: round;
+            stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 2.6s ease-out forwards; }
+    .name { font: 700 54px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #e8ecea; letter-spacing: -1.5px; opacity: 0; animation: fade .8s ease 1.6s forwards; }
+    .role { font: 400 17px 'Cascadia Code', Consolas, Menlo, monospace; fill: #5cffb1; opacity: 0; animation: fade .8s ease 2.1s forwards; }
+    .hud  { font: 400 12px 'Cascadia Code', Consolas, Menlo, monospace; fill: #8a9693; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @keyframes fade { to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .wave { animation: none; stroke-dashoffset: 0; } .name, .role { animation: none; opacity: 1; } }
+  </style>
+  <rect class="bg" width="900" height="200" rx="14"/>
+  <g class="grid">
+    <path d="M90 0V200M180 0V200M270 0V200M360 0V200M450 0V200M540 0V200M630 0V200M720 0V200M810 0V200M0 50H900M0 150H900"/>
+  </g>
+  <path class="axis" d="M0 100H900"/>
+  <path class="wave" d="M20 100 C40 60,55 52,70 52 L110 52 C125 52,140 148,170 148 L210 148 C225 148,240 52,270 52 L310 52 C325 52,340 148,370 148 L410 148 C425 148,440 52,470 52 L510 52 C525 52,540 148,570 148 L610 148 C625 148,640 52,670 52 L710 52 C725 52,740 148,770 148 L810 148 C825 148,850 100,880 100"/>
+  <rect x="0" y="66" width="900" height="70" fill="#07090a" fill-opacity=".72"/>
+  <text class="name" x="40" y="118">Arjun Singh</text>
+  <text class="role" x="372" y="116">software engineer · catches what others miss</text>
+  <text class="hud" x="40" y="186">$ ngspice arjun.cir  ✓ simulation completed successfully</text>
+</svg>
