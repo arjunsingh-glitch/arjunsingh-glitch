@@ -19,3 +19,5 @@ SDE Intern <b>@InboxKit</b> Â· Semester-Long Intern <b>@FOSSEE, IIT Bombay</b> Â
 <p align="center">
 <img src="https://skillicons.dev/icons?i=go,js,python,java,nodejs,react,nextjs,mongodb,redis,docker,kubernetes,githubactions,linux&theme=dark" alt="Go, JavaScript, Python, Java, Node.js, React, Next.js, MongoDB, Redis, Docker, Kubernetes, GitHub Actions, Linux">
 </p>
+
+<img src="./blackhole.gif" alt="Animated black hole with a glowing accretion disk" width="100%">
