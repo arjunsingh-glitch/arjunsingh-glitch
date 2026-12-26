@@ -1,4 +1,4 @@
-<a href="https://arjunsinghdev.github.io"><img src="./banner.svg" alt="Arjun Singh" width="100%"></a>
+<a href="https://arjunsinghdev.github.io"><img src="./banner-robot.svg" alt="Arjun Singh" width="100%"></a>
 
 <p align="center">
 SDE Intern <b>@InboxKit</b> · Semester-Long Intern <b>@FOSSEE, IIT Bombay</b> · CSE <b>@VIT Bhopal</b>
