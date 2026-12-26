@@ -1,4 +1,4 @@
-<a href="https://arjunsinghdev.github.io"><img src="./banner-robot.svg" alt="Arjun Singh" width="100%"></a>
+<a href="https://arjunsinghdev.github.io"><img src="./robot-story.svg" alt="Arjun Singh. A pixel cartoon: a robot offers a flower to a busy robot at her desk, gets turned down, and his best friend cheers him up." width="100%"></a>
 
 <p align="center">
 SDE Intern <b>@InboxKit</b> · Semester-Long Intern <b>@FOSSEE, IIT Bombay</b> · CSE <b>@VIT Bhopal</b>
