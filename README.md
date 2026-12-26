@@ -17,5 +17,5 @@ SDE Intern <b>@InboxKit</b> · Semester-Long Intern <b>@FOSSEE, IIT Bombay</b> �
 | 🛰️ **[Stackwatch](https://github.com/arjunsinghdev/stackwatch)** | Buying signals for sales teams from companies' job posts. Go, Docker, Kubernetes. |
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=go,js,python,java,nodejs,react,nextjs,mongodb,redis,docker,kubernetes,githubactions,linux&theme=dark" alt="Go, JavaScript, Python, Java, Node.js, React, Next.js, MongoDB, Redis, Docker, Kubernetes, GitHub Actions, Linux">
+<img src="https://skillicons.dev/icons?i=go,js,python,nodejs,react,nextjs,mongodb,redis,docker,kubernetes,githubactions,linux&theme=dark" alt="Go, JavaScript, Python, Java, Node.js, React, Next.js, MongoDB, Redis, Docker, Kubernetes, GitHub Actions, Linux">
 </p>
