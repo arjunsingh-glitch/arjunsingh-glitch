@@ -1,39 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200" role="img" aria-label="Arjun Singh: building Fledgeboard and Stackwatch">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" role="img" aria-label="Arjun Singh">
   <style>
-    .bg { fill: #07090a; }
-    .grid { stroke: #5cffb1; stroke-opacity: .07; stroke-width: 1; }
-    .axis { stroke: #5cffb1; stroke-opacity: .16; stroke-width: 1; }
+    .grid { stroke: #5cffb1; stroke-opacity: .07; }
+    .axis { stroke: #5cffb1; stroke-opacity: .16; }
     .glow { fill: none; stroke: #5cffb1; stroke-opacity: .16; stroke-width: 10; stroke-linejoin: round; }
     .wave { fill: none; stroke: #5cffb1; stroke-width: 2.5; stroke-linejoin: round; }
-    .trace { stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 6s ease-in-out infinite; }
     .name { font: 700 54px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #e8ecea; letter-spacing: -1.5px; }
-    .role { font: 400 17px 'Cascadia Code', Consolas, Menlo, monospace; fill: #5cffb1; }
-    .hud  { font: 400 12px 'Cascadia Code', Consolas, Menlo, monospace; fill: #8a9693; }
-    .cursor { fill: #5cffb1; animation: blink 1.1s steps(1) infinite; }
-    /* draw the trace, hold it, fade it, start again */
-    @keyframes draw {
-      0%   { stroke-dashoffset: 1400; opacity: 1; }
-      45%  { stroke-dashoffset: 0;    opacity: 1; }
-      80%  { stroke-dashoffset: 0;    opacity: 1; }
-      95%  { stroke-dashoffset: 0;    opacity: 0; }
-      100% { stroke-dashoffset: 1400; opacity: 0; }
+    .hud { font: 400 12px 'Cascadia Code', Consolas, Menlo, monospace; fill: #8a9693; }
+    /* everything plays once and holds its last frame */
+    .trace { stroke-dasharray: 1400; animation: draw 2.6s ease-out both; }
+    .run { transform: translateX(690px); animation: run 4.4s .7s linear both; }
+    .hop { animation: hop 4.4s .7s both; }
+    .stand { animation: stand 4.4s .7s step-end both; }
+    .stride { opacity: 0; animation: stride 4.4s .7s step-end both; }
+    .ok { animation: ok .3s 5s both; }
+    .eyes { transform-origin: 0 5px; animation: blink 4s 6s infinite; }
+    .cursor { animation: ok .01s 5s both, cursor 1.1s 5.1s steps(1) infinite; }
+    @keyframes draw { from { stroke-dashoffset: 1400; } to { stroke-dashoffset: 0; } }
+    /* land on the first flat top, then run and jump to each of the next three */
+    @keyframes run {
+      0%, 10% { transform: translateX(76px); }
+      16% { transform: translateX(104px); } 36% { transform: translateX(276px); }
+      42% { transform: translateX(304px); } 62% { transform: translateX(476px); }
+      68% { transform: translateX(504px); } 88% { transform: translateX(676px); }
+      94%, 100% { transform: translateX(690px); }
     }
-    @keyframes blink { 50% { opacity: 0; } }
-    @media (prefers-reduced-motion: reduce) {
-      .trace { animation: none; stroke-dashoffset: 0; }
-      .cursor { animation: none; }
+    @keyframes hop {
+      0% { transform: translateY(-110px); animation-timing-function: ease-in; }
+      10%, 36%, 62%, 88%, 100% { transform: translateY(0); }
+      16%, 42%, 68% { transform: translateY(0); animation-timing-function: cubic-bezier(.33,.67,.67,1); }
+      26%, 52%, 78% { transform: translateY(-44px); animation-timing-function: cubic-bezier(.33,0,.67,.33); }
     }
+    @keyframes stride { 0% { opacity: 1; } 10% { opacity: 0; } 13% { opacity: 1; } 36% { opacity: 0; } 39% { opacity: 1; } 62% { opacity: 0; } 65% { opacity: 1; } 88% { opacity: 0; } 91% { opacity: 1; } 94%, 100% { opacity: 0; } }
+    @keyframes stand { 0% { opacity: 0; } 10% { opacity: 1; } 13% { opacity: 0; } 36% { opacity: 1; } 39% { opacity: 0; } 62% { opacity: 1; } 65% { opacity: 0; } 88% { opacity: 1; } 91% { opacity: 0; } 94%, 100% { opacity: 1; } }
+    @keyframes ok { from { fill-opacity: 0; } to { fill-opacity: 1; } }
+    @keyframes blink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.1); } }
+    @keyframes cursor { 0% { fill-opacity: 1; } 50% { fill-opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
-  <rect class="bg" width="900" height="200" rx="14"/>
-  <path class="grid" d="M90 0V200M180 0V200M270 0V200M360 0V200M450 0V200M540 0V200M630 0V200M720 0V200M810 0V200M0 50H900M0 150H900"/>
-  <path class="axis" d="M0 100H900"/>
-  <g class="trace">
-    <path class="glow" d="M20 100 C40 60,55 52,70 52 L110 52 C125 52,140 148,170 148 L210 148 C225 148,240 52,270 52 L310 52 C325 52,340 148,370 148 L410 148 C425 148,440 52,470 52 L510 52 C525 52,540 148,570 148 L610 148 C625 148,640 52,670 52 L710 52 C725 52,740 148,770 148 L810 148 C825 148,850 100,880 100" pathLength="1400" stroke-dasharray="1400"/>
-  </g>
-  <path class="wave trace" d="M20 100 C40 60,55 52,70 52 L110 52 C125 52,140 148,170 148 L210 148 C225 148,240 52,270 52 L310 52 C325 52,340 148,370 148 L410 148 C425 148,440 52,470 52 L510 52 C525 52,540 148,570 148 L610 148 C625 148,640 52,670 52 L710 52 C725 52,740 148,770 148 L810 148 C825 148,850 100,880 100" pathLength="1400"/>
-  <rect x="0" y="66" width="900" height="70" fill="#07090a" fill-opacity=".74"/>
-  <text class="name" x="40" y="118">Arjun Singh</text>
-  <text class="role" x="372" y="116">building Fledgeboard and Stackwatch</text>
-  <text class="hud" x="40" y="186">$ ngspice arjun.cir  ✓ simulation completed successfully</text>
-  <rect class="cursor" x="468" y="176" width="7" height="13"/>
+  <defs>
+    <clipPath id="card"><rect width="900" height="240" rx="14"/></clipPath>
+    <filter id="soft" color-interpolation-filters="sRGB" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+  <rect width="900" height="240" rx="14" fill="#07090a"/>
+  <path class="grid" d="M90 0V240M180 0V240M270 0V240M360 0V240M450 0V240M540 0V240M630 0V240M720 0V240M810 0V240M0 46H900M0 94H900M0 190H900"/>
+  <path class="axis" d="M0 142H900"/>
+  <path class="glow trace" d="M20 142 C40 102,55 94,70 94 L110 94 C125 94,140 190,170 190 L210 190 C225 190,240 94,270 94 L310 94 C325 94,340 190,370 190 L410 190 C425 190,440 94,470 94 L510 94 C525 94,540 190,570 190 L610 190 C625 190,640 94,670 94 L710 94 C725 94,740 190,770 190 L810 190 C825 190,850 142,880 142" pathLength="1400"/>
+  <path class="wave trace" d="M20 142 C40 102,55 94,70 94 L110 94 C125 94,140 190,170 190 L210 190 C225 190,240 94,270 94 L310 94 C325 94,340 190,370 190 L410 190 C425 190,440 94,470 94 L510 94 C525 94,540 190,570 190 L610 190 C625 190,640 94,670 94 L710 94 C725 94,740 190,770 190 L810 190 C825 190,850 142,880 142" pathLength="1400"/>
+  <rect x="24" y="118" width="318" height="52" fill="#07090a" fill-opacity=".9" filter="url(#soft)"/>
+  <text class="name" x="40" y="160">Arjun Singh</text>
+  <text class="hud" x="40" y="222">$ ngspice arjun.cir<tspan class="ok">  ✓ simulation completed successfully</tspan><tspan class="cursor" fill="#5cffb1"> ▌</tspan></text>
+  <g clip-path="url(#card)"><g class="run"><g class="hop">
+    <g transform="translate(-18 51) scale(3)" shape-rendering="crispEdges">
+      <rect x="6" y="0" width="1" height="1" fill="#ffb454"/><rect x="6" y="1" width="1" height="1" fill="#8a9693"/><rect x="2" y="2" width="8" height="1" fill="#e8ecea"/><rect x="2" y="3" width="1" height="1" fill="#e8ecea"/><rect x="3" y="3" width="6" height="1" fill="#10201a"/><rect x="9" y="3" width="1" height="1" fill="#e8ecea"/><rect x="2" y="4" width="1" height="1" fill="#e8ecea"/><rect x="3" y="4" width="6" height="1" fill="#10201a"/><rect x="9" y="4" width="1" height="1" fill="#e8ecea"/><rect x="2" y="5" width="1" height="1" fill="#e8ecea"/><rect x="3" y="5" width="6" height="1" fill="#10201a"/><rect x="9" y="5" width="1" height="1" fill="#e8ecea"/><rect x="2" y="6" width="1" height="1" fill="#e8ecea"/><rect x="3" y="6" width="6" height="1" fill="#10201a"/><rect x="9" y="6" width="1" height="1" fill="#e8ecea"/><rect x="2" y="7" width="8" height="1" fill="#e8ecea"/><rect x="4" y="8" width="4" height="1" fill="#8a9693"/><rect x="1" y="9" width="1" height="1" fill="#ffb454"/><rect x="2" y="9" width="8" height="1" fill="#e8ecea"/><rect x="10" y="9" width="1" height="1" fill="#ffb454"/><rect x="1" y="10" width="1" height="1" fill="#ffb454"/><rect x="3" y="10" width="2" height="1" fill="#e8ecea"/><rect x="5" y="10" width="2" height="1" fill="#5cffb1"/><rect x="7" y="10" width="2" height="1" fill="#e8ecea"/><rect x="10" y="10" width="1" height="1" fill="#ffb454"/><rect x="3" y="11" width="6" height="1" fill="#e8ecea"/>
+      <g class="eyes"><rect x="4" y="4" width="1" height="2" fill="#5cffb1"/><rect x="7" y="4" width="1" height="2" fill="#5cffb1"/></g>
+      <g class="stand"><rect x="3" y="12" width="2" height="1" fill="#8a9693"/><rect x="7" y="12" width="2" height="1" fill="#8a9693"/><rect x="3" y="13" width="2" height="1" fill="#8a9693"/><rect x="7" y="13" width="3" height="1" fill="#8a9693"/></g>
+      <g class="stride"><rect x="2" y="12" width="2" height="1" fill="#8a9693"/><rect x="8" y="12" width="2" height="1" fill="#8a9693"/><rect x="1" y="13" width="2" height="1" fill="#8a9693"/><rect x="9" y="13" width="2" height="1" fill="#8a9693"/></g>
+    </g>
+  </g></g></g>
 </svg>
